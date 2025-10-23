@@ -1,0 +1,5 @@
+venv/
+/__pycache__/
+pipeline/bert-sentiment-model
+pipeline/bert_local
+pipeline/packed_envs

@@ -1,0 +1,11 @@
+pandas 
+pyspark
+findspark 
+pyarrow 
+transformers 
+torch
+protobuf
+torchaudio
+datasets 
+scikit-learn 
+accelerate>=0.26.0
